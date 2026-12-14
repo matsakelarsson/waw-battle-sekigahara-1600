@@ -1,0 +1,1 @@
+# Track-check findings this battle means (npm run tracks): one key per line, as printed after "allow:", each with a # comment saying why. None at present: the side changes are separate units (a Western block gone and an Eastern block begun in the same minute), which the check does not count as stacking, and the Ike-dera pond drowning of the 1893 history is told, not drawn.

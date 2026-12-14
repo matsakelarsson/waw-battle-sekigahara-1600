@@ -1,0 +1,16 @@
+# Wikidata items with coordinates within 12 km of Sekigahara station (the view,
+# Tarui, Nangū, Kurihara and Makita), with their Japanese and English labels,
+# instance-of and heritage designation: the camp-site markers (陣跡), monuments,
+# graves, shrines, temples, hills and historic sites.
+SELECT ?item ?ja ?en ?coord ?instLabel ?heritageLabel WHERE {
+  SERVICE wikibase:around {
+    ?item wdt:P625 ?coord .
+    bd:serviceParam wikibase:center "Point(136.4700 35.3620)"^^geo:wktLiteral .
+    bd:serviceParam wikibase:radius "12" .
+  }
+  OPTIONAL { ?item rdfs:label ?ja . FILTER(LANG(?ja) = "ja") }
+  OPTIONAL { ?item rdfs:label ?en . FILTER(LANG(?en) = "en") }
+  OPTIONAL { ?item wdt:P31 ?inst . }
+  OPTIONAL { ?item wdt:P1435 ?heritage . }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en,ja". }
+}

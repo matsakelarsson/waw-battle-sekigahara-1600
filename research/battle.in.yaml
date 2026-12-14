@@ -1,0 +1,293 @@
+id: sekigahara-1600
+name: Battle of Sekigahara
+war: sekigahara-campaign
+step: 4
+start: 1600-10-20T21:00
+end: 1600-10-21T17:30
+view:
+  center: [136.4865, 35.3570]
+  size_km: [10.6, 6.4]
+sides:
+  - { id: east, name: Eastern army (Tokugawa Ieyasu and his allies), ink: navy, polities: [tokugawa-shogunate] }
+  - { id: west, name: Western army (Ishida Mitsunari and the Toyotomi loyalists), ink: orange, polities: [western-army-1600, mori-clan, shimazu-clan] }
+terrain:
+  relief:
+    base_smoothing_m: 30
+    exaggeration: 1.5
+    contour_interval_m: 10
+    resolution_m: 10
+    margin: [0.21, 0.28]
+    elevation:
+      grid: research/downloads/gsi-dem
+      source: "Geospatial Information Authority of Japan, 地理院タイル (標高タイル: DEM5A from laser survey, DEM5B and DEM10B where it has none), processed into a lon/lat grid (research/dem.mjs); 出典: 国土地理院ウェブサイト"
+    exclude:
+@@EXCLUDES@@
+  ground:
+    default: { kind: heath, text: "The low hills round the basin, cut for fodder, green manure and fuel: grass and brush with scattered pine. Open enough to walk and ride through, steep in places.", source: "topography.md 7 (the 1931 designation text: Sasaoyama in short grass and pines; Momokubari in grass with young cedar)", estimate: true, why: "How the hills were covered in 1600 is not known; the early modern practice near villages was to cut them over" }
+    areas:
+@@AREAS@@
+  features:
+@@FEATURES@@
+
+units:
+@@UNITS@@
+
+people:
+@@PEOPLE@@
+
+moments:
+  - t: 1600-10-20T21:00   # notes chronology A4, A5; time-of-day §1, §2, §6
+    title: Out of Ōgaki in the rain
+    body:
+      - "On the evening of 20 October Ishida Mitsunari takes the Western army out of Ōgaki castle to block the Nakasendō at Sekigahara, where Ieyasu’s next march would pass. A letter two Tokugawa officers wrote on the 17th says they burned Ōgaki’s outer enceinte and left at the fifth hour of the night, about 19:45 (the 1893 General Staff history says 19:00). They light no torches, and they bind the horses’ tongues. Shimazu leaves matches burning on bamboo poles in his empty camp. Fukuhara Nagataka stays in Ōgaki with 7,500 men."
+      - "The order of march is Ishida, Shimazu, Konishi, then Ukita. The road runs by Noguchi onto the Makita road, round the south side of Nangūsan: more than 4 ri (16 km) of narrow, rough road in heavy rain. The only guide is the watch-fires of Chōsokabe’s camp on Kuriharayama. The map opens at 21:00, with Ishida’s men coming in from the east below Nangū. Ōtani and the Mōri group on Nangū have been in place for days, Kobayakawa on Matsuoyama since the 14th."
+      - "Times are local mean time at Sekigahara (Japanese Standard Time came only in 1888, and would be 6 minutes earlier). The date is Keichō 5, 9th month, 15th day: 21 October 1600 in the Gregorian calendar, the 14th being 20 October. The sources count unequal hours. Day and night were each six 刻, from first light to dusk and back, so a day hour that October was about 122 minutes. Hours like “the hour of the dragon” are converted here, and where it matters both readings are given."
+    facts:
+      - ["Moon", "two days before full, high in the south about 22:00, set 04:43, hidden by the rain cloud"]
+      - ["Sun on 21 October", "first light (明け六つ) 05:39, sunrise 06:12, noon 11:45, sunset 17:18"]
+    view: { center: [136.5150, 35.3480], size_km: [8, 5] }
+  - t: 1600-10-20T22:00   # notes chronology A3, A5; forces §4; people (Kobayakawa, Kikkawa)
+    title: Ishida rides round his allies
+    body:
+      - "Ishida rides ahead of his column. He goes first to Okagahana, where Natsuka Masaie and Ankokuji Ekei are camped, then on to the foot of Matsuoyama. There he tells Kobayakawa’s man Hiraoka Yorikatsu that Kobayakawa should attack when he sees the signal fire. Then he goes on to Yamanaka to confer with Ōtani Yoshitsugu (the 1893 history)."
+      - "He is too late on both flanks. Kobayakawa Hideaki had moved onto Matsuoyama on the 14th with about 8,000 men, and Ii Naomasa and Honda Tadakatsu had already given an oath to Hiraoka and Inaba Masanari. On Nangū, Kikkawa Hiroie had agreed through Kuroda Nagamasa and Fukushima Masanori that the Mōri would not fight. Hostages were exchanged and an oath of Honda and Ii is dated the 14th. Watanabe Daimon reads the pact as Mōri Terumoto’s own truce with Ieyasu; it was not told to Mōri Hidemoto or Ankokuji."
+      - "About midnight the rain comes down “like bamboo spears”, Fuwa Kuzaemon of the Ukita rearguard remembered, and the column falls into disorder."
+    view: { center: [136.5000, 35.3500], size_km: [7, 4.4] }
+  - t: 1600-10-21T01:15   # notes chronology A5, C2 (Shiramine 2), D4; topography (Sasaoyama)
+    title: Ishida on Sasaoyama
+    body:
+      - "Ishida’s men reach Sekigahara (at 01:00 in the 1893 history; drawn a little later here). They take Koseki village and block the Hokkoku road north to Echizen. Ishida camps on Sasaoyama, with Shima Sakon and Gamō Yorisato in front behind a double palisade. Ōtani has come down from the Yamanaka heights behind the Fujikawa, facing east, with his own 600 picked men palisaded further back against Matsuoyama. Wakisaka, Kutsuki, Ogawa and Akaza stand at Hirano below Matsuo."
+      - "This is the traditional line of the 1893 General Staff map, and the map draws it. Shiramine Jun argues that the map is a Meiji invention. The letters of 1600 call the battle Yamanaka, not Sekigahara, and he puts the Western main body in a dense position in the hills at Yamanaka, perhaps the earthwork at Tamajō, with only Ōtani pushed forward into the plain."
+    view: { center: [136.4590, 35.3660], size_km: [2.8, 1.8] }
+  - t: 1600-10-21T02:00   # notes chronology A6; time-of-day §6
+    title: Ieyasu leaps up
+    body:
+      - "At Okayama, his hilltop headquarters above Akasaka, Ieyasu had feared a night attack. At midnight Nishio Mitsunori reports from Sone that the enemy is leaving by Noguchi for the Makita road, and Fukushima’s envoy Sobue Hōsai brings the same news. Ieyasu leaps up; the 1893 history has him with the news about 02:00."
+      - "The Eastern army is to march from 03:00 along the Nakasendō in two columns, Fukushima leading the left and Kuroda the right. Katō, Tōdō and the rest follow, with Matsudaira Tadayoshi and Ii Naomasa in the centre. Honda Tadakatsu covers the Makita road. Ikeda Terumasa, Asano Yoshinaga, Yamauchi Kazutoyo and Arima Toyouji stay to watch Nangū. Takahashi Yōsuke reads Kikkawa’s letter of the 17th as putting Ii still at Akasaka when the van left Tarui."
+    view: { center: [136.5300, 35.3650], size_km: [8, 5] }
+  - t: 1600-10-21T04:00   # notes chronology A5; time-of-day §2
+    title: The Shimazu at Koike
+    body:
+      - "The Shimazu reach Koike village at 04:00, 1.5 chō (160 m) to Ishida’s right; a Shimazu memoir has Toyohisa forming at dawn, 1.5 chō from Ishida. Konishi Yukinaga comes in next, on the Shimazu right, at North Tenmanyama. The Ukita, last on the road, are still far back. The moon sets at 04:43; the last of the march is made in the dark and the rain."
+    view: { center: [136.4700, 35.3560], size_km: [4, 2.6] }
+  - t: 1600-10-21T05:15   # notes chronology A6; time-of-day §2, §3
+    title: Ieyasu rides out
+    body:
+      - "Ieyasu eats and arms lightly, in only a cuirass, a black haori and a lacquered hat; his men catch up with him at Tarui. He rides out “as the east was just growing pale” (the 1893 history, after his physician Itasaka Bokusai). That is nautical dawn, 05:16. He enters the map at its east edge about 05:45."
+      - "First light, 明け六つ, the start of the day’s first hour, falls at 05:39: the sun 7° below the horizon, as a later almanac defined it. The six day hours of 21 October run 05:39–07:41 (卯, the hare), 07:41–09:43 (辰, the dragon), 09:43–11:45 (巳, the snake), 11:45–13:47 (午, the horse), then 未 and 申 to dusk at 17:50. Modern writers read the sources’ hours as fixed two-hour blocks centred on even clock hours (辰 about 08:00, 巳 about 10:00, 午 about noon). The two readings drift apart through the day, by about an hour after noon."
+    view: { center: [136.5400, 35.3700], size_km: [6, 3.8] }
+  - t: 1600-10-21T05:45   # notes chronology A7, C2 (Shiramine 4)
+    title: Collision in the fog
+    body:
+      - "At first light the Eastern van reaches the post station. Drizzle is still falling and the fog is so thick “one could hardly see a foot ahead”. Fukushima’s leading men run into the tail of the Western army, Ukita’s baggage, at the crossroads of the Nakasendō and the Ise road, and the scouts clash. The Eastern columns halt to wait for the fog to lift."
+      - "Fuwa Kuzaemon, in Ukita’s rearguard, tells it from the other side. In the dark and rain the van of Kuroda and Fukushima became mixed with his men so that friend could not be told from foe. “It was already about daybreak, I think”, when he met Fukushima’s officer Ozeki Iwami. They exchanged names, and Fuwa’s seven or eight spearmen drove Ozeki’s men back 4 or 5 chō. Then “as the day broke the fog lifted”, and he found himself among the Eastern army “like clouds”, and cut his way out. Shiramine reads this as proof that at dawn both armies were still on the march."
+    view: { center: [136.4660, 35.3615], size_km: [1.8, 1.2] }
+  - t: 1600-10-21T07:00   # notes chronology B1; forces §1, §7, §8; time-of-day §2, §4
+    title: Two armies in the fog
+    body:
+      - "Both sides form up between 06:00 and 07:00. From the north the West has Ishida on Sasaoyama, the Shimazu at Koike, Konishi and the Ukita before Tenmanyama, and Ōtani’s men behind the Fujikawa. Kobayakawa is on Matsuoyama and the four below it. The Mōri, Kikkawa, Ankokuji, Natsuka and Chōsokabe stand on and round Nangū, behind the Eastern army. The East fills the valley east of the post station, and Ieyasu comes up to Momokubariyama. After 07:00 there is still no fighting (the 1893 history)."
+      - "Ieyasu’s physician wrote that among the hills one could not see 14 or 15 ken (25–27 m). When the fog lifted one could just see 50 or 100 ken, “and then the fog came down again; one moment a few enemy flags could be seen, the next nothing”. The sun rose at 06:12 behind the Eastern army, in the Western army’s faces, but no source mentions it."
+      - "Strengths here are from the lists of 1600, where they exist. The famous figures, East 74,000 and West 82,000, are the 1893 history’s arithmetic of 3 men per 100 koku, which it said itself were not real numbers. Shiramine puts Ishida, the Shimazu, Ukita, Konishi and Ōtani together at 17,900 or fewer."
+    facts:
+      - ["East at Sekigahara", "about 52,700, with Ieyasu’s own 20,000; 16,300 more facing Nangū"]
+      - ["West in Ishida’s line", "about 26,700, the Ukita 10,000 of it"]
+      - ["Kobayakawa and the four", "about 12,900 (Kobayakawa 8,000)"]
+      - ["On and round Nangū", "about 19,800"]
+    view: { center: [136.4780, 35.3600], size_km: [5, 3.2] }
+  - t: 1600-10-21T08:00   # notes chronology B2, D5; forces §3
+    title: Ii and Tadayoshi fire first
+    body:
+      - "Matsudaira Tadayoshi, Ieyasu’s son, and his father-in-law Ii Naomasa ride past Fukushima’s flank with about 30 horsemen. Fukushima’s man Kani Saizō objects that Fukushima has the van. They open fire on the Ukita “at about 8 a.m.” (the 1893 history; the Edo chronicles say the battle began at the hour of the dragon, 06:45–08:45 by the fixed hours). At once the line takes fire: Fukushima’s 800 guns on the Ukita, Tōdō and Kyōgoku on Ōtani, the Oda, Furuta and others on Konishi, and Kuroda, Hosokawa, Tanaka and Katō on Ishida."
+      - "Whom Ii struck is disputed: the Ukita in the 1893 history, the Shimazu van in a Shimazu account. Takahashi calls the story a later creation; Mizuno Goki defends it from the officers’ letter; Kasaya Kazuhiko and Watanabe Daimon see an agreed reconnaissance or first attack. The revisionists put the real opening earlier and elsewhere: Tōdō’s men, by their own memoir, attacked Ōtani at dawn."
+    view: { center: [136.4620, 35.3640], size_km: [2.4, 1.6] }
+  - t: 1600-10-21T08:25   # notes chronology B4, D9; forces §2.1 (Ikoma)
+    title: Shima Sakon is shot
+    body:
+      - "Ikoma Kazumasa leads the first push on Ishida’s front and is driven back by Shima Sakon and a large gun. Meanwhile Kuroda sends a picked party, guided by Takenaka’s men, round the foot of Iwateyama by the Aikawa onto Shima’s flank. Suga Rokunosuke’s musketeers shoot Shima from a knoll, and his men carry him off."
+      - "What became of him is not known. The two Tokugawa officers list him among the dead. The Japanese accounts have him dying of the wound, killed charging after noon, or killed by Togawa Michiyasu, and later legend has him escape to die in Kyoto in 1632. Gamō Yorisato fights on beside him."
+    view: { center: [136.4610, 35.3720], size_km: [1.8, 1.2] }
+  - t: 1600-10-21T08:45   # notes chronology B3, B4, B5
+    title: Akashi drives Fukushima back
+    body:
+      - "The Ukita, formed in five lines, stand up to Fukushima’s musketry. Their van under Akashi Teruzumi drives Fukushima back several chō, and the flags sway back and forth two or three times. The fog has still not cleared. To the south Ōtani’s front crosses the Fujikawa and nearly throws back Tōdō, Kyōgoku and Oda. To the north Tanaka goes out ahead of the others and is thrown back more than a chō. Konishi’s front breaks under Terasawa and Togawa."
+      - "Ishida sends Yasojima Sukezaemon, then comes himself, to ask the Shimazu to advance. Toyohisa refuses: today each fights for himself. Far back, Ieyasu hears three great war cries in the fog and sends Oguri and Yonezu to look."
+    view: { center: [136.4600, 35.3640], size_km: [2.6, 1.7] }
+  - t: 1600-10-21T09:00   # notes chronology B6; forces §4; time-of-day §6
+    title: Signal fires that nobody answers
+    body:
+      - "Ishida lights signal fires on Maruyama, part of Sasaoyama, and on Tenmanyama for Kobayakawa and the Mōri to come down. No one moves. Ishida, Ōtani and Konishi send envoys to Matsuo. No letter of 1600 mentions the fires, and Murdoch puts them at noon."
+      - "On Nangū, Natsuka and Ankokuji urge the Mōri down. Kikkawa, in front of Hidemoto, keeps his pact and blocks the way, and Ankokuji, Natsuka and Chōsokabe are held by his standing still. The story that Kikkawa put off the envoys by saying Hidemoto was eating his lunch is Edo tradition. Told by Honda that the troops on Nangū will not come down, Ieyasu moves forward after 09:00 to the east end of the post station."
+    view: { center: [136.4900, 35.3560], size_km: [7, 4.4] }
+  - t: 1600-10-21T10:00   # notes chronology B6, C2, C3, D5; time-of-day §4, §5
+    title: The hour of the snake
+    body:
+      - "By the hour of the snake (about 10:00) the fog has gone, and a writer of about 1601 has a clear sky. Honda Tadakatsu goes into the centre against Konishi and the Ukita. On the map the line holds where it has swayed all morning; as the Kuroda house history put it, the battle “began at the hour of the dragon and was still undecided at the snake and the horse”."
+      - "Here the revisionist account parts from the traditional one. The two Tokugawa officers wrote two days later that the battle was joined at Sekigahara “at the hour of the snake on the 15th”. Shiramine reads this with the letters of Kikkawa, a Kyoto courtier and the Jesuits, who all stress how fast the West broke. In his reading Ōtani had been destroyed at dawn by the East and Kobayakawa, the main Western body was routed at once after 10:00, and all was over by noon: a pursuit, not a pitched battle. Kasaya answers that the skirmishing began about 08:00 and the general attack at 10:00, and that “at once” is a stock phrase."
+    view: { center: [136.4650, 35.3620], size_km: [3.2, 2] }
+  - t: 1600-10-21T11:00   # notes chronology B5, B6; time-of-day §6
+    title: Still undecided
+    body:
+      - "At 11:00 Ieyasu moves 3 or 4 chō further on (1893 history). Ishida goes to the Shimazu again (about 11:00 in the National Park Service’s account) and is refused again. Near noon Ieyasu asks Kuroda about Kobayakawa, hears Kubojima Magobei’s report, and bites his finger in anger."
+    view: { center: [136.4700, 35.3620], size_km: [3.6, 2.3] }
+  - t: 1600-10-21T11:45   # notes chronology B7, D7; time-of-day §3
+    title: Shots at Matsuoyama, by the story
+    body:
+      - "By the traditional story Ieyasu now has his gun captain Fuse Magobei, with Fukushima’s man Hotta Kan’emon, fire towards Matsuoyama to make Kobayakawa choose. It is solar noon, and the day’s fourth hour begins."
+      - "The story is in none of the early accounts. It first appears in the 1660s or 1680s (a war chronicle of 1663, or the Kuroda house history of 1688), and the versions disagree on who fired and to what effect. Shiramine and Goza Yūichi call it an invention; Kasaya allows it a core of truth."
+    view: { center: [136.4620, 35.3540], size_km: [3.4, 2.2] }
+  - t: 1600-10-21T11:50   # notes chronology B7, B8; forces §1.1, §4
+    title: Kobayakawa comes down
+    body:
+      - "Kobayakawa sends his left and right heads, Hiraoka Yorikatsu and Inaba Masanari, down Matsuoyama. His 600 musketeers fire on Ōtani. Matsuno Shigemoto refuses to attack and stands watching. Ōtani has expected it. His 600 men, with Toda and Hiratsuka turning from the front to help, throw the attackers back 5 chō and kill Okudaira Sadaharu, Ieyasu’s man with Kobayakawa."
+      - "Kobayakawa’s 8,000 is the figure of the West’s own list and of the 1893 history’s narrative. The 15,600 often given, and in World at War’s step, is the history’s 3-men-per-100-koku quota for his lands. On the map his bodies change colour as they attack: the Western blocks end and Eastern blocks take their place. The Jesuit letter says he turned at the start, with three other lords, and Shiramine has him come down to the knoll at Fujishita in the morning."
+    facts:
+      - ["Kobayakawa", "8,000: Hiraoka and Inaba 2,000 each, his own 3,000, Matsuno 1,000"]
+    view: { center: [136.4530, 35.3540], size_km: [2.4, 1.6] }
+  - t: 1600-10-21T12:30   # notes chronology B8; forces §4
+    title: The four turn
+    body:
+      - "Kobayakawa brings his main body down. It is thrown back again, 370 killed and wounded against Ōtani’s 180. Ieyasu orders a great shout and a general advance. Tōdō signals with a flag, and Wakisaka Yasuharu, Kutsuki Mototsuna, Ogawa Suketada and Akaza Naoyasu, won over through Tōdō before the battle, turn on Ōtani’s flank from Hirano. Toda Katsushige and Hiratsuka Tamehiro are killed."
+    view: { center: [136.4530, 35.3570], size_km: [2, 1.3] }
+  - t: 1600-10-21T12:50   # notes chronology B8, C2 (Shiramine 6), C3
+    title: Ōtani’s end
+    body:
+      - "Ōtani Yoshitsugu, carried in a palanquin, kills himself. Yuasa Gosuke hides his head, which was never found, and dies. His son Yoshikatsu and Kinoshita Yoritsugu flee towards Echizen."
+      - "That evening Ieyasu wrote to Date Masamune that “today, the 15th, at the hour of the horse” he fought at Yamanaka in Mino and took them all. The hour of the horse is 10:45–12:45 by the fixed hours, 11:45–13:47 by the unequal ones. Either way it puts the decision about noon, which fits the traditional turn of Kobayakawa at noon as well as the revisionists’ battle that was over by noon."
+    view: { center: [136.4510, 35.3590], size_km: [1.6, 1.1] }
+  - t: 1600-10-21T13:00   # notes chronology B9; forces §6
+    title: The line breaks from the south
+    body:
+      - "With traitors on its flank, the West gives way from the south. Konishi breaks first, then the Ukita, with over 2,000 killed and wounded. Akashi stops Ukita Hideie from charging to his death, and Ukita flees towards Ibuki. Fugitives run into the Shimazu, who threaten to cut them down; some drown in the Ike-dera pond. The letters of 1600 say the West was broken “at once” and went up into the hills."
+    view: { center: [136.4570, 35.3650], size_km: [2.4, 1.6] }
+  - t: 1600-10-21T13:30   # notes chronology B4, B9; people (Ishida, Konishi, Ankokuji)
+    title: Ishida flees
+    body:
+      - "Ishida has held through seven or eight rounds. Now his line breaks. Gamō Yorisato and his son are killed (by Oda Yūraku’s men in the 1893 history), and Ishida flees north-west over Aikawayama, east of Ibuki, towards Ōmi. Tanaka Yoshimasa’s men take him at Furuhashi on 27 October; Konishi is taken on 25 October and Ankokuji on 29 October. All three are beheaded at Rokujō-gawara in Kyoto on 6 November 1600."
+    view: { center: [136.4580, 35.3740], size_km: [2.2, 1.5] }
+  - t: 1600-10-21T13:40   # notes chronology B10, D8; forces §6; time-of-day §3
+    title: The Shimazu break out
+    body:
+      - "The Shimazu stand alone. Yoshihiro wants to charge Ieyasu; Toyohisa and Chōjuin Moriatsu talk him out of it. They will cut through the Eastern army and leave by Makita, south-east in one body, with their standards thrown away. They are about 300 of the 1,500 they began with. Fukushima, Kobayakawa, Honda and Ii go after them."
+      - "The Shimazu account puts all this later, in the hours of the sheep and the monkey. By the unequal hours that is from about 14:30 into a downpour at 16:00, and it is hard to fit to a battle over by noon."
+    view: { center: [136.4700, 35.3570], size_km: [3.4, 2.2] }
+  - t: 1600-10-21T14:15   # notes chronology B10, D10; time-of-day §4
+    title: Utōzaka
+    body:
+      - "Toyohisa turns back to hold the pursuers and is killed about a chō behind Yoshihiro, by tradition at Utōzaka on the Ise road, where a monument stands. Other traditions have him die beyond the Shōji pass or early, near the post station; the Shimazu searched for three years and never knew. In the Shimazu account the sky clouds over now and the rain begins again."
+    view: { center: [136.4790, 35.3530], size_km: [2.4, 1.6] }
+  - t: 1600-10-21T14:30   # notes chronology B10, D11; people (Ii)
+    title: The pursuit is stopped
+    body:
+      - "At Makita Chōjuin Moriatsu stays behind with 13 men (18 in another account) and dies calling himself by Yoshihiro’s title, to draw the pursuit onto himself. Matsudaira Tadayoshi is wounded. Ii Naomasa, far ahead with his horsemen, is shot from his saddle by Kashiwagi Gendō, a Shimazu gunman hidden in the reeds: in the left hand in the Shimazu account, in the leg in another. At 14:30 Ieyasu stops the pursuit. About 80 Shimazu cross the Makita river and go south by the Ise road and the Komano pass; some 80 reached Satsuma."
+    view: { center: [136.4850, 35.3440], size_km: [2.6, 1.7] }
+  - t: 1600-10-21T15:15   # notes chronology B11, B12, D12
+    title: The head inspection
+    body:
+      - "Ieyasu holds the head inspection on the Fujikawa heights south-west of Tenmanyama (1893 history; Jinbano, where his last camp is marked today, is the other tradition). He gives Kuroda a sword by Yoshimitsu and dresses Ii’s wound himself. Fukushima boasts that they crushed a great enemy in half a day. Kobayakawa comes to apologise and asks to lead the attack on Sawayama, Ishida’s castle."
+      - "Behind the Eastern army Natsuka and Chōsokabe flee towards Ise, losing 50 and 80 men to their pursuers, and Kikkawa and Mōri Hidemoto withdraw towards Ōmi. Hidemoto went up into the Ibuki hills and reached Osaka without a fight."
+    view: { center: [136.4700, 35.3560], size_km: [6, 3.8] }
+  - t: 1600-10-21T16:30   # notes chronology B12; forces §6; time-of-day §2
+    title: Evening
+    body:
+      - "Kobayakawa, Wakisaka and Kutsuki set off for Sawayama, and Ii goes to Imasu. The rest bivouac at Yamanaka, Sekigahara and Nogami, and Ieyasu sleeps in Ōtani’s empty camp. The Western dead are counted at about 8,000; the Eastern losses were not recorded. The sun sets at 17:18 behind the hills; the moon, nearly full, rises behind the cloud."
+      - "Sawayama fell on 24 October and Ōgaki on 29 October. In World at War’s step the night march follows the Nakasendō; here it follows the Makita road south of Nangū, as in the 1893 history and Nishio’s report."
+    view: { center: [136.4650, 35.3600], size_km: [4, 2.6] }
+weather:
+  text: "Heavy rain fell through the night as the Western army marched from Ōgaki, coming down hardest about midnight. At dawn it eased to drizzle, and a thick fog filled the valley; it came and went through the early morning and had cleared by the hour of the snake (about 10:00). A Shimazu account alone has cloud and rain again in the afternoon, heavy by the breakout. No source gives the wind (Murdoch's westerly gale has no source), so smoke rises where it is made. Sunrise 06:12, sunset 17:18, local mean time; a moon two days before full stood high all night above the cloud."
+  source: "research/notes/time-of-day.md §2 and §4: the 1893 General Staff history (images 0110, 0114-0117), Fuwa Kuzaemon's memoir, Itasaka Bokusai's diary, Ōta Gyūichi's 内府公軍記 via the Japanese Wikipedia, the Shimazu account (tale 105); sun and moon computed with research/sun.mjs"
+  haze:
+    - { t: 1600-10-20T21:00, amount: 0.3 }
+    - { t: 1600-10-20T23:45, amount: 0.5 }
+    - { t: 1600-10-21T04:00, amount: 0.8 }
+    - { t: 1600-10-21T05:40, amount: 0.95 }
+    - { t: 1600-10-21T07:30, amount: 0.9 }
+    - { t: 1600-10-21T08:30, amount: 0.65 }
+    - { t: 1600-10-21T09:30, amount: 0.4 }
+    - { t: 1600-10-21T10:30, amount: 0.15 }
+    - { t: 1600-10-21T13:30, amount: 0.15 }
+    - { t: 1600-10-21T14:15, amount: 0.35 }
+    - { t: 1600-10-21T15:00, amount: 0.5 }
+    - { t: 1600-10-21T17:30, amount: 0.45 }
+  sun:
+    - { t: 1600-10-20T21:00, amount: 0.0 }
+    - { t: 1600-10-21T07:30, amount: 0.0 }
+    - { t: 1600-10-21T09:00, amount: 0.15 }
+    - { t: 1600-10-21T10:30, amount: 0.5 }
+    - { t: 1600-10-21T12:30, amount: 0.55 }
+    - { t: 1600-10-21T13:45, amount: 0.3 }
+    - { t: 1600-10-21T14:30, amount: 0.05 }
+    - { t: 1600-10-21T17:30, amount: 0.0 }
+  fires:
+    - name: Chōsokabe's watch-fires
+      at: [136.53888, 35.33547]
+      radius_m: 120
+      from: 1600-10-20T21:00
+      until: 1600-10-21T05:30
+      text: "The watch-fires of Chōsokabe Morichika's camp on Kuriharayama, the only guide of the Western columns on the Makita road through the rain (the 1893 history). How long they burned is a guess."
+    - name: Ishida's signal fire on Maruyama
+      at: [136.45818, 35.37241]
+      radius_m: 40
+      from: 1600-10-21T09:00
+      until: 1600-10-21T11:30
+      text: "Ishida's signal for Kobayakawa and the Mōri to come down, on Maruyama, part of Sasaoyama; nobody answered. Only the Edo accounts and the 1893 history have it, and the hour is an estimate."
+    - name: Signal fire on Tenmanyama
+      at: [136.45468, 35.36377]
+      radius_m: 40
+      from: 1600-10-21T09:00
+      until: 1600-10-21T11:30
+      text: "The second signal fire of the 1893 history, on Tenmanyama. The hour is an estimate."
+notes:
+  - "Which account is drawn. The map draws the traditional account: the 1893 General Staff history (日本戦史 関原役), built from the Edo chronicles. It is the only account with a clock for the whole day, it is the one visitors know, and it is the one World at War tells: fog until about 08:00, even fighting until noon, Kobayakawa's turn about noon, the collapse from the south at 13:00-13:30, the Shimazu breakout and the end of the pursuit at 14:30."
+  - "The revisionist account (Shiramine Jun, with Takahashi Yōsuke, Andō Yūichirō and others; Watanabe Daimon on the Mōri pact) is built from the letters of 1600, the Jesuit annual letter and the Shimazu and Ukita memoirs. In it the West stood in the hills at Yamanaka; the East and Kobayakawa destroyed Ōtani at dawn; Ukita's rearguard was caught on the march; the main Western body was routed at once after the hour of the snake (about 10:00); and all was over by noon. Kasaya Kazuhiko and Mizuno Goki argue against parts of it. The moments give it beside the traditional account wherever the two part; it is not drawn because it gives no clock between dawn and noon and no positions beyond the Ōtani front."
+  - "The clock. Local mean time at Sekigahara (Japanese Standard Time would be 6 minutes earlier). The sources' hours are temporal: day and night each of six 刻, from first light (sun 7°22′ below the horizon) to dusk, so a day hour on 21 October was about 122 minutes and a night hour 118. The 1893 history's clock hours are conversions of the Edo hours as fixed two-hour blocks (辰 about 08:00, 巳 about 10:00, 午 about noon), not separate evidence; the map follows them, and the moments give the other reading where it matters. Every hour before 08:00 and after 14:30 is the 1893 history's or an estimate."
+  - "Changing sides. The template has no way for a unit to change side in mid-track, so each unit that turned (Kobayakawa's three attacking bodies; Wakisaka, Kutsuki, Ogawa and Akaza) is drawn twice: a Western block that ends at the minute of the turn (11:50 for Kobayakawa, 12:30 for the four), and an Eastern block that starts at the same place in the same minute. Matsuno Shigemoto, who would not attack, stays Western. Kobayakawa and Wakisaka are listed with the East as people, because they had come to terms before the battle."
+  - "Strengths are from the lists of 1600 where they exist (the Fukushima memorandum for the East, the West's own list 備口人数), from the commanders' letters where these differ, and otherwise from the 1893 history's quotas: East 52,700 at Sekigahara and 16,300 facing Nangū, West 59,400 with Kobayakawa, the four and the Nangū group. The 1893 figures (East 74,000, West 82,000, Kobayakawa 15,600) are 3 men per 100 koku, and the history says itself they are not counts. The Ukita are drawn as 10,000, the most Ukita could have raised; the 1893 history has 17,220, and Shiramine under 3,000. Frontages assume about 5 m² a man, wider than deep. Terasawa and Tsutsui are drawn though their presence is doubted."
+  - "Positions follow the 1893 history and the camp markers set up from 1931 on, which mark the traditional places, not surveyed ones. Gamō's place, the Ukita's lines, the centre groups of the East and the bivouacs after 14:00 are sketches. The East's march is drawn on the Nakasendō in two columns; the West's night march on the Makita road south of Nangū, as in the 1893 history and Nishio's report (World at War's step draws it along the Nakasendō). Roads are routed along today's lanes between their old waypoints."
+  - "The ground. Relief from the GSI elevation tiles (laser survey where available); the Sekigahara basin has been reshaped by the Meiji railway, the Shinkansen, the Meishin motorway, quarries and a dam lake, and a strip along each modern work is replaced by the ground around it. The rice paddies of 1600 are drawn as harvested stubble (the template has no paddy kind); in late October most were harvested, and how wet they stood after the night's rain is a guess. The paddies follow GSI's layer of the Meiji 1:20,000 sheets (1888-1909), the villages their 1891 cores made smaller; the dry fields of the fans, the hills as cut-over grass and brush and the woods above them are placed by height and slope. All of this is an estimate."
+sources:
+  - title: "Army General Staff (参謀本部), 日本戦史 関原役 (1893), main text, documents and supplementary tales, NDL Digital Collections"
+    url: https://dl.ndl.go.jp/pid/771074
+  - title: "日本戦史 関原役, documents volume (letters of 1600, incl. Ieyasu to Date Masamune, 9/15)"
+    url: https://dl.ndl.go.jp/pid/771072
+  - title: "日本戦史 関原役, supplementary tales (Itasaka Bokusai's diary, the Kuroda house history, the Shimazu account)"
+    url: https://dl.ndl.go.jp/pid/771073
+  - title: "白峰旬, 関ヶ原の戦いにおける石田三成方軍勢の布陣位置についての新解釈 (史学論叢 46, 2016)"
+    url: https://beppu-u.repo.nii.ac.jp/record/2002278
+  - title: "白峰旬, 関ヶ原の戦いのとらえ方について (史学論叢 43)"
+    url: https://beppu-u.repo.nii.ac.jp/record/2002243
+  - title: "白峰旬, 『十六・七世紀イエズス会日本報告集』における関ヶ原の戦い関連の記載についての考察 (その2)"
+    url: https://beppu-u.repo.nii.ac.jp/record/2002264
+  - title: "白峰旬, フィクションとしての「問鉄砲」 (パート1), 別府大学紀要 54 (2013)"
+    url: https://beppu-u.repo.nii.ac.jp/record/2000750
+  - title: "白峰旬, 関ヶ原の戦いの布陣図に関する考察"
+    url: https://beppu-u.repo.nii.ac.jp/record/2001668
+  - title: "白峰旬, 「山へ取上候」の意味について (2025)"
+    url: https://beppu-u.repo.nii.ac.jp/record/2003930
+  - title: "白峰旬, 豊臣秀家 (宇喜多秀家) の関ヶ原本戦 (Fuwa Kuzaemon's memoir)"
+    url: https://beppu-u.repo.nii.ac.jp/record/2006199
+  - title: "高橋陽介, two articles from 『シン・関ヶ原』, gendai.media"
+    url: https://gendai.media/articles/-/160537
+  - title: "河合敦, nippon.com"
+    url: https://www.nippon.com/ja/articles/print/1084
+  - title: "呉座勇一, president.jp (on the 問鉄砲)"
+    url: https://president.jp/articles/-/75298
+  - title: "James Murdoch, A History of Japan, vol. 2 (1903), pp. 413-420"
+    url: https://archive.org/details/historyofjapan02murd
+  - title: "US National Park Service, The Battle of Sekigahara"
+    url: https://www.nps.gov/articles/000/battle-of-sekigahara.htm
+  - title: "関ヶ原の戦い - Japanese Wikipedia (incl. Kasaya Kazuhiko 2022 and the officers' letter of 9/17, quoted there)"
+    url: https://ja.wikipedia.org/wiki/%E9%96%A2%E3%83%B6%E5%8E%9F%E3%81%AE%E6%88%A6%E3%81%84
+  - title: "Battle of Sekigahara - English Wikipedia"
+    url: https://en.wikipedia.org/wiki/Battle_of_Sekigahara
+  - title: "島津の退き口 - Japanese Wikipedia"
+    url: https://ja.wikipedia.org/wiki/%E5%B3%B6%E6%B4%A5%E3%81%AE%E9%80%80%E3%81%8D%E5%8F%A3
+  - title: "Geospatial Information Authority of Japan, elevation tiles (出典：国土地理院ウェブサイト)"
+    url: https://maps.gsi.go.jp/development/ichiran.html
+  - title: "今昔マップ on the web (Meiji 1:20,000 sheets), Tani Kenji"
+    url: https://ktgis.net/kjmapw/
+  - title: "Gifu Prefecture tourism pages for the camp markers (岐阜の旅ガイド)"
+    url: https://www.kankou-gifu.jp/
+  - title: "Sekigahara town, 関ケ原古戦場 spot pages and maps"
+    url: https://www.sekigahara1600.com/
+  - title: "OpenStreetMap contributors (roads, water, places; ODbL)"
+    url: https://www.openstreetmap.org/
