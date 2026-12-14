@@ -12,9 +12,9 @@
 // 21st (negative on the 20th); tm() writes them for tracks.mjs.
 //
 // Kobayakawa's three attacking bodies and the four (Wakisaka, Kutsuki, Ogawa,
-// Akaza) change sides in the battle. The site has one side to a unit, so each
-// is two units: the Western one goes ("gone") at the minute the body turns and
-// an Eastern one starts there, so it changes colour in place.
+// Akaza) change sides in the battle. Each is laid out here as two (w-… until
+// the minute it turns, e-… after), and printed as one unit, without the prefix,
+// whose first Eastern point carries `side: east` (TURNED below).
 //
 // Run by tools/research/assemble.mjs; printed with tools/research/tracks.mjs.
 import { readFileSync } from 'node:fs';
@@ -630,8 +630,18 @@ const PEOPLE = new Set(['ieyasu', 'ii-naomasa', 'matsudaira-tadayoshi', 'honda-t
   'ishida-mitsunari', 'shima-sakon', 'gamo-yorisato', 'shimazu-yoshihiro', 'shimazu-toyohisa', 'konishi-yukinaga', 'ukita-hideie', 'akashi-teruzumi',
   'otani-yoshitsugu', 'hiratsuka-tamehiro', 'toda-katsushige', 'kobayakawa-hideaki', 'wakisaka-yasuharu', 'mori-hidemoto', 'kikkawa-hiroie',
   'ankokuji-ekei', 'natsuka-masaie', 'chosokabe-morichika']);
-for (const [id, side, name, short, type, echelon, men, cmd] of UNITS) {
-  const tr = TR.get(id).sort((a, b) => a[0] - b[0]), out = [];
+// The turned bodies: the Western track up to the turn, then the Eastern, going over at its first point.
+const TURNED = new Map(['kob-hiraoka', 'kob-inaba', 'kob-main', 'wakisaka', 'kutsuki', 'ogawa', 'akaza'].map((k) => [`w-${k}`, k]));
+for (const [w, k] of TURNED) {
+  const e = TR.get(`e-${k}`).sort((a, b) => a[0] - b[0]), t0 = e[0][0];
+  const before = TR.get(w).filter((p) => p[0] < t0);
+  e[0] = [...e[0].slice(0, 6), e[0][6] ?? null, e[0][7] ?? null, 'east'];
+  TR.set(w, [...before, ...e]);
+}
+for (const [id0, side, name0, short, type, echelon, men, cmd] of UNITS) {
+  if (id0.startsWith('e-') && TURNED.has(`w-${id0.slice(2)}`)) continue;
+  const id = TURNED.get(id0) ?? id0, name = TURNED.has(id0) ? `${name0}, who turned against the West` : name0;
+  const tr = TR.get(id0).sort((a, b) => a[0] - b[0]), out = [];
   for (const p of tr) {
     if (out.length && out.at(-1)[0] === p[0]) { if (['gone', 'destroyed', 'routed'].includes(p[5]) || (p[6] && !out.at(-1)[6])) out[out.length - 1] = p; continue; }
     if (out.length && ['gone', 'destroyed'].includes(out.at(-1)[5])) break;
@@ -716,12 +726,12 @@ P('otani-yoshitsugu', 'Ōtani Yoshitsugu', 'Western general, ill and carried in 
 ]);
 P('hiratsuka-tamehiro', 'Hiratsuka Tamehiro', 'Western commander at the Ōtani front', 'west', [['p21:00', 'w-hiratsuka']], [ev('12:44', 'killed', 'Killed when the four turn on his flank', 'w-hiratsuka')]);
 P('toda-katsushige', 'Toda Katsushige', 'Western commander at the Ōtani front', 'west', [['p21:00', 'w-toda']], [ev('12:44', 'killed', "Killed, by Oda Nagataka's hand in one account", 'w-toda')]);
-P('kobayakawa-hideaki', 'Kobayakawa Hideaki', 'Western general on Matsuoyama, already pledged to Ieyasu; turned at noon', 'east', [['p21:00', 'w-kob-main'], ['11:50', 'e-kob-main']], [
-  ev('11:50', 'command', 'Orders his army down Matsuoyama against Ōtani', 'e-kob-main'),
-  ev('16:00', 'action', "Has apologised to Ieyasu and asked to lead the attack on Ishida's castle of Sawayama; marches west (it fell on 24 October)", 'e-kob-main'),
+P('kobayakawa-hideaki', 'Kobayakawa Hideaki', 'Western general on Matsuoyama, already pledged to Ieyasu; turned at noon', 'east', [['p21:00', 'kob-main']], [
+  ev('11:50', 'command', 'Orders his army down Matsuoyama against Ōtani', 'kob-main'),
+  ev('16:00', 'action', "Has apologised to Ieyasu and asked to lead the attack on Ishida's castle of Sawayama; marches west (it fell on 24 October)", 'kob-main'),
 ]);
-P('wakisaka-yasuharu', 'Wakisaka Yasuharu', 'Western general at Hirano, won over by Tōdō; turned at 12:30', 'east', [['p21:00', 'w-wakisaka'], ['12:30', 'e-wakisaka']], [
-  ev('12:30', 'command', "Turns on Ōtani's flank with Kutsuki, Ogawa and Akaza", 'e-wakisaka'),
+P('wakisaka-yasuharu', 'Wakisaka Yasuharu', 'Western general at Hirano, won over by Tōdō; turned at 12:30', 'east', [['p21:00', 'wakisaka']], [
+  ev('12:30', 'command', "Turns on Ōtani's flank with Kutsuki, Ogawa and Akaza", 'wakisaka'),
 ]);
 P('mori-hidemoto', 'Mōri Hidemoto', 'Commander of the Mōri army on Nangūsan', 'west', [['p21:00', 'w-mori-1']], [
   ev('09:05', 'action', 'Does not come down: Kikkawa, below him, will not move', 'w-mori-1'),

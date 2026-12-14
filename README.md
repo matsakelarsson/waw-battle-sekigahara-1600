@@ -63,7 +63,7 @@ the quarries, the golf courses, the industrial ground and the dam lake are
 left out and filled in from the ground round them.
 
 **Estimates.** These are drawn by estimate, and each says so on the map: the
-rice paddies (as harvested stubble: the template has no paddy kind) from
+rice paddies (most of them reaped, soaked by the night's rain) from
 GSI's layer of the Meiji sheets; the dry fields of the fans; the hills as
 cut-over grass and brush with woods above; the villages, as their 1891 cores
 made smaller; the three old roads, routed along today's lanes between the
